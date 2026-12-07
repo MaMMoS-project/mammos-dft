@@ -67,7 +67,7 @@ doi: [10.5281/zenodo.15754929](https://doi.org/10.5281/zenodo.15754929).
   year={2025},
   publisher={Zenodo},
   doi={10.5281/zenodo.15754929},
-  url={https://doi.org/10.5281/zenodo.15754929}
+  url={https://github.com/MaMMoS-project/mammos-dft}
 }
 ```
 
