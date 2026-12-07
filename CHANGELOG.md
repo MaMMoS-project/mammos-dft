@@ -6,6 +6,13 @@ This project uses [towncrier](https://towncrier.readthedocs.io/) and the changes
 
 <!-- towncrier release notes start -->
 
+## [mammos-dft 0.6.0](https://github.com/MaMMoS-project/mammos-dft/tree/0.6.0) – 2026-12-07
+
+### Changed
+
+- The `MicromagneticProperties` class is now a subclass of `mammos_entity.EntityCollection` and not a Pydantic `dataclass` anymore. Therefore the `pydantic` dependency was removed. ([#76](https://github.com/MaMMoS-project/mammos-dft/pull/76))
+
+
 ## [mammos-dft 0.5.0](https://github.com/MaMMoS-project/mammos-dft/tree/0.5.0) – 2026-03-06
 
 ### Added

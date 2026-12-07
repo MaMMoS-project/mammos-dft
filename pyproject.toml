@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "mammos-dft"
-version = "0.5.0"
+version = "0.6.0"
 description = "Database of DFT-computed magnetic properties of selected materials."
 readme = "README.md"
 authors = [
