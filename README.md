@@ -1,5 +1,5 @@
 # mammos-dft
-Density functional theory (DFT) database for magnetic materials.
+Database of DFT-computed magnetic properties of selected materials.
 
 
 | Description   | Badge                                                                                                                                                                                                                                                                                                |
