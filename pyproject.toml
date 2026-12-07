@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "mammos-dft"
 version = "0.5.0"
-description = "Density functional theory (DFT) methods package for ab-initio calculations."
+description = "Database of DFT-computed magnetic properties of selected materials."
 readme = "README.md"
 authors = [
   { name = "Andrea Petrocchi" },
