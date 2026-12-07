@@ -1,5 +1,5 @@
 # mammos-dft
-Density functional theory (DFT) package for ab-initio calculations.
+Database of DFT-computed magnetic properties of selected materials.
 
 
 | Description   | Badge                                                                                                                                                                                                                                                                                                |
