@@ -32,7 +32,7 @@
     }
   ],
   "title": "mammos-dft",
-  "description": "Density functional theory (DFT) methods package for ab-initio calculations.",
+  "description": "Database of DFT-computed magnetic properties of selected materials.",
   "upload_type": "software",
   "license": "mit",
   "language": "eng",
